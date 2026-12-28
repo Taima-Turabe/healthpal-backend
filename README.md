@@ -15,6 +15,37 @@ It provides **remote consultations, medical sponsorships, medication coordinatio
 
 ---
 
+
+## My Contributions — Taima Turabi
+
+As a backend developer in this collaborative academic project,
+I implemented and documented 35 REST API endpoints across two
+major modules using Node.js, Express.js, and MySQL.
+
+### Health Education & Public Health Alerts (24 endpoints)
+
+- Health guide management, search, filtering, and pagination.
+- Webinar scheduling, registration, and capacity management.
+- MySQL transactions and row-level locking to prevent
+  overbooking and duplicate registrations.
+- Location-based health alerts, acknowledgements, and statistics.
+
+### Vaccination Record Tracker (11 endpoints)
+
+- Vaccination records, patient history, and dose reminders.
+- Role-based authorization and patient ownership checks.
+- Vaccination certificate generation.
+- OpenFDA API integration for vaccine information and
+  reported adverse event counts.
+
+### Contribution Links
+
+- [My Development Branch](https://github.com/Taima-Turabe/healthpal-backend/tree/Taima)
+- [Health Education & Public Health Alerts Documentation](https://github.com/JanaDroubi/healthpal-backend/wiki/F4.-Health-Education-&-Public-Health-Alerts)
+- [Vaccination Tracker Documentation](https://github.com/JanaDroubi/healthpal-backend/wiki/F8.Vaccination-Record-Tracker)
+- [Original Team Repository](https://github.com/JanaDroubi/healthpal-backend)
+
+
 ## 📚 Table of Contents
 
 1. [Project Overview](#project-overview)
